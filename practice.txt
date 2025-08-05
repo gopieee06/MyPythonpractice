@@ -1,0 +1,4 @@
+hi every one.
+we are learning file handling I/O
+using javascript.
+i like programming in javascript.
